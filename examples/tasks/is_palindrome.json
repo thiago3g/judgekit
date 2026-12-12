@@ -1,0 +1,72 @@
+{
+  "id": "is_palindrome",
+  "prompt": "Write is_palindrome(s) -> bool: True if s reads the same forwards and backwards, ignoring case and non-alphanumeric characters.",
+  "entrypoint": "is_palindrome",
+  "timeout_s": 5,
+  "cases": [
+    {
+      "args": [
+        "racecar"
+      ],
+      "expected": true,
+      "hidden": false,
+      "name": "simple"
+    },
+    {
+      "args": [
+        "A man, a plan, a canal: Panama"
+      ],
+      "expected": true,
+      "hidden": false,
+      "name": "punctuation"
+    },
+    {
+      "args": [
+        "hello"
+      ],
+      "expected": false,
+      "hidden": false,
+      "name": "negative"
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": true,
+      "hidden": true,
+      "name": "empty"
+    },
+    {
+      "args": [
+        "No 'x' in Nixon"
+      ],
+      "expected": true,
+      "hidden": true,
+      "name": "apostrophes"
+    },
+    {
+      "args": [
+        "ab"
+      ],
+      "expected": false,
+      "hidden": true,
+      "name": "two chars"
+    },
+    {
+      "args": [
+        "0P"
+      ],
+      "expected": false,
+      "hidden": true,
+      "name": "digit vs letter"
+    },
+    {
+      "args": [
+        "Was it a car or a cat I saw?"
+      ],
+      "expected": true,
+      "hidden": true,
+      "name": "sentence"
+    }
+  ]
+}
