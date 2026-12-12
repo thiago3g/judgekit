@@ -1,6 +1,6 @@
 # judgekit
 
-[![CI](https://github.com/OWNER/judgekit/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/judgekit/actions)
+[![CI](https://github.com/thiago3g/judgekit/actions/workflows/ci.yml/badge.svg)](https://github.com/thiago3g/judgekit/actions)
 
 A small, dependency-free Python tool for **evaluating AI-generated code**. It runs candidate
 solutions against hidden test cases in a sandboxed subprocess, scores them, flags suspicious
